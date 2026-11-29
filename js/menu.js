@@ -1,18 +1,14 @@
-alert("menu carregado");
+const botaoMenu = document.getElementById("menuFuncionalidades");
+const submenu = document.getElementById("submenuFuncionalidades");
 
-const botaoMenu =
-document.getElementById("menuFuncionalidades");
+if (botaoMenu && submenu) {
 
-const submenu =
-document.getElementById("submenuFuncionalidades");
+    botaoMenu.addEventListener("click", function(e) {
 
-console.log(botaoMenu);
-console.log(submenu);
+        e.preventDefault();
 
-botaoMenu.addEventListener("click", function(e){
+        submenu.classList.toggle("show");
 
-    e.preventDefault();
+    });
 
-    submenu.classList.toggle("show");
-
-});
+}
